@@ -1,1 +1,2 @@
-Welcome to the stocks wiki!
+[TODO](https://github.com/ryukaider/stocks/wiki/TODO)
+[Notes](https://github.com/ryukaider/stocks/wiki/Notes)
