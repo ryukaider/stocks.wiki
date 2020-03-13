@@ -1,7 +1,7 @@
 # Prerequisites
 Python 3.6.9
 
-Pip
+pip
 
 `sudo apt install python-pip`
 
