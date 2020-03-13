@@ -3,6 +3,8 @@ Python 3.6.9
 
 `sudo apt-get install python3`
 
+`sudo apt-get upgrade python3`
+
 pip
 
 `sudo apt install python-pip`
