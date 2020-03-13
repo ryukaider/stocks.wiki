@@ -1,15 +1,15 @@
 # Prerequisites
-Python 3.6.9
+## Python3
 
 `sudo apt-get install python3`
 
 `sudo apt-get upgrade python3`
 
-pip
+## pip
 
 `sudo apt install python-pip`
 
-Pytest
+## Pytest
 
 `pip3 install pytest`
 
