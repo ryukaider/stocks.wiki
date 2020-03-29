@@ -16,3 +16,9 @@
 `python3 -m pytest`
 
 ## PostgreSQL
+
+## Visual Studio Code
+
+If using Visual Studio Code, this line can be added to `.vscode/settings.json` to prevent warnings:
+
+`"python.autoComplete.extraPaths": ["./stocks"]`
