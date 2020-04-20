@@ -1,6 +1,7 @@
 # High priority
 * Add tests for new random utilities
 * postgres method to add row by primary key
+* Update table when schema changes
 
 # Calculations
 * Dividend yield calculations
