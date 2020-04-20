@@ -2,6 +2,7 @@
 * Add tests for new random utilities
 * postgres method to add row by primary key
 * Update table when schema changes
+* Consolidate _get_value() and _update_row()
 
 # Calculations
 * Dividend yield calculations
