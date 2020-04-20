@@ -1,3 +1,7 @@
+# High priority
+* Add tests for new random utilities
+* postgres method to add row by primary key
+
 # Calculations
 * Dividend yield calculations
 * Forward P/E
