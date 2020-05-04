@@ -19,7 +19,8 @@
 
 ## Add to PYTHONPATH
 
-Linux example:
+Linux example, in .bashrc:
+
 `PYTHONPATH="${PYTHONPATH}:/path/to/some/cool/python/package/:/path/to/another/cool/python/package/"`
 
 `export PYTHONPATH`
