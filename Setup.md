@@ -17,6 +17,14 @@
 
 ## PostgreSQL
 
+## Add to PYTHONPATH
+
+Linux example:
+`PYTHONPATH="${PYTHONPATH}:/path/to/some/cool/python/package/:/path/to/another/cool/python/package/"
+export PYTHONPATH`
+
+In PyCharm, can make the directory as "sources root"
+
 ## Visual Studio Code
 
 If using Visual Studio Code, this line can be added to `.vscode/settings.json` to prevent warnings:
