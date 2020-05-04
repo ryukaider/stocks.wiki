@@ -9,7 +9,7 @@
 
 `sudo apt install python-pip`
 
-## Pytest
+## PyTest
 
 `pip3 install pytest`
 
