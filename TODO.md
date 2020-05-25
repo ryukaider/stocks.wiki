@@ -25,3 +25,7 @@
 * Unit Tests
 * Code coverage
 * Run tests with fresh setup
+
+# Misc
+* stocks/api_to_database_table/alpha_vantage_to_daily_history.py
+** Handle existing ticker/date rows
