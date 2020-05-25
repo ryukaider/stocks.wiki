@@ -24,3 +24,4 @@
 # Tests
 * Unit Tests
 * Code coverage
+* Run tests with fresh setup
