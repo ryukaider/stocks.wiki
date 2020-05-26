@@ -29,3 +29,4 @@
 # Misc
 - stocks/api_to_database_table/alpha_vantage_to_daily_history.py
   - Handle existing ticker/date rows
+- Yearly history - Don't add row if no data
