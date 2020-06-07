@@ -32,3 +32,4 @@
 - Yearly history - Don't add row if no data
 - Yearly history - Some rows have no end price but do have an average price
 - Update tickers only once per day
+- Run query in database instead of tables
