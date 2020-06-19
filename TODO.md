@@ -33,3 +33,4 @@
 - Yearly history - Some rows have no end price but do have an average price
 - Update tickers only once per day
 - Run query in database instead of tables
+- api_progress table - Rename daily_history -> daily_history_updated
